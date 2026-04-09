@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    transition: all 0.4s ease; /* Layout change smooth dikhega */
+}
+
+#answer {
+    height: 80px;
+    background-color: #222;
+    color: white;
+    width: 320px; /* Default Width */
+    text-align: end;
+    font-size: 40px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    border-radius: 10px 10px 0px 0px;
+    overflow: hidden;
+    transition: width 0.4s ease;
+}
+
+#buttons {
+    width: 320px; /* Default Width */
+    background-color: #444;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 Column layout */
+    gap: 10px;
+    padding: 10px;
+    border-radius: 0px 0px 10px 10px;
+    transition: width 0.4s ease;
+}
+
+button {
+    height: 60px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+}
+
+/* --- LANDSCAPE MODE LOGIC --- */
+body.landscape #answer, 
+body.landscape #buttons {
+    width: 600px; /* Width badh jayegi */
+}
